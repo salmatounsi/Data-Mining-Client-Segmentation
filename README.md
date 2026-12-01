@@ -76,9 +76,9 @@ The analysis highlights significant differences in customer contribution to tota
 
 | File | Description |
 |---|---|
-| [Jupyter Notebook](Projet_DM_MedinaMarket.ipynb) | Complete analysis and implementation |
-| [Project Report](Data_Mining.pdf) | Detailed methodology, experiments and findings |
-| [Segmentation Results](segments.csv) | Final customer-to-segment assignments |
+| [Jupyter Notebook](notebooks/Projet_DM_MedinaMarket.ipynb) | Complete analysis and implementation |
+| [Project Report](reports/Data_Mining.pdf) | Detailed methodology, experiments and findings |
+| [Segmentation Results](results/segments.csv) | Final customer-to-segment assignments |
 
 ## Team
 
